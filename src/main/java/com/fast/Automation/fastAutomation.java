@@ -32,7 +32,6 @@ public class fastAutomation {
 		System.out.println(speedValueElement.getText() + " " +  speedUnitElement.getText());
 	
 		classname = speedValueElement.getAttribute("class");
-		
 		if(classname!= null && classname.contains("succeeded")) {
 			break;
 		}
